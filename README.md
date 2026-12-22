@@ -1,2 +1,3 @@
 # handwritten_digit_recognition
-handwritten digit recognition demo
+Handwritten digit recognition demo for Introduction to AI and Systems course
+*(Hikmet Dinç - 2504010471)*
